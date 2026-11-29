@@ -1,4 +1,5 @@
-<img width="706" height="393" alt="1000012001" src="https://github.com/user-attachments/assets/9105ae9a-a463-498f-92c3-6df0056e5264" />
+<img width="540" height="345" alt="1000012236" src="https://github.com/user-attachments/assets/9a591f61-3b44-4bc0-b3f9-248d8afaa1ee" />
+
 
 
 
@@ -9,8 +10,8 @@
 ⠀⠀⠀⠀ ⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀     
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀━━━ 
 
-⠀⠀⠀⠀ ⠀𓏼⠀⠀⠀” ⠀𝓘𝖿 𝗒𝗈𝗎 𝗇𝖾𝖾𝖽 𝗆𝖾,
-⠀⠀⠀⠀⠀⠀⠀⠀⠀◡⠀⠀⠀𝗂𝗅𝗅 𝖻𝖾 𝗵𝗲𝗿𝗲.⠀”
+⠀⠀⠀⠀ ⠀wip
+⠀⠀⠀⠀⠀⠀⠀⠀⠀
 
 
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀  
