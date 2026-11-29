@@ -1,4 +1,4 @@
-<img width="540" height="330" alt="1000012238" src="https://github.com/user-attachments/assets/b983247c-c841-4d9e-85ca-c7366bdef0b2" />
+<img width="540" height="400" alt="1000012237" src="https://github.com/user-attachments/assets/9a5cc6dd-d4f7-4a60-911c-8d1b4334b95b" />
 
 
 
@@ -11,7 +11,8 @@
 ⠀⠀⠀⠀ ⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀     
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀━━━ 
 
-⠀⠀⠀⠀ ⠀wip
+⠀⠀⠀⠀ ⠀⠀⠀⠀ᣟ˳͡ ⠀⠀𝓔𝗑𝗉𝗋𝖾𝗌𝗌 𝗒𝗈𝗎𝗋𝗌𝖾𝗅𝖿,
+⠀⠀⠀⠀⠀⠀◡⠀⠀⠀𝖽𝗈𝗇'𝗍 𝓡𝖾𝗉𝗋𝖾𝗌𝗌 𝗒𝗈𝗎𝗋𝗌𝖾𝗅𝖿.   𓏼
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀
 
 
