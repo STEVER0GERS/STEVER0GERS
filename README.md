@@ -9,4 +9,7 @@
 ㅤㅤㅤㅤㅤㅤㅤ
 ㅤㅤ۫ ׅㅤㅤㅤㅤㅤ
 ㅤㅤㅤㅤㅤㅤㅤ
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ. ݁
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+ㅤㅤㅤㅤㅤㅤㅤ
+<img width="500" height="215" alt="1000012910" src="https://github.com/user-attachments/assets/496c122d-8ea0-42ae-b857-bc5bc66bfcf2" />
+
