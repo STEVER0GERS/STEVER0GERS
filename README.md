@@ -1,3 +1,2 @@
-<img width="736" height="245" alt="1000013063" src="https://github.com/user-attachments/assets/8102d2a8-81e4-4d6e-9681-ddf0bbe8606c" />
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ    ㅤㅤㅤㅤreworking,ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ please waitㅤㅤㅤㅤㅤㅤㅤㅤㅤ
-ㅤㅤㅤㅤ     ㅤㅤㅤwith patience.ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+<img width="1536" height="2048" alt="1000013248" src="https://github.com/user-attachments/assets/805c6f55-b912-4d81-8f97-570a865be424" />
+ㅤㅤㅤㅤㅤㅤㅤ
