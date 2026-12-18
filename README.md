@@ -1,4 +1,5 @@
-<img width="500" height="215" alt="1000012910" src="https://github.com/user-attachments/assets/f3a70ef4-34be-4c93-b8d8-d7264782d7f4" />
+<img width="540" height="240" alt="1000012911" src="https://github.com/user-attachments/assets/5c12037a-2086-4a7d-980f-f832d365c56e" />
+
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ𝗂 𝗌𝖾𝖾 𝗒𝗈𝗎 𝗅𝗂𝗄𝖾 𝗍𝗁𝖺𝗍, 
