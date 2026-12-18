@@ -1,2 +1,7 @@
-<img width="1536" height="2048" alt="1000013248" src="https://github.com/user-attachments/assets/805c6f55-b912-4d81-8f97-570a865be424" />
+<img width="736" height="245" alt="1000013063" src="https://github.com/user-attachments/assets/36bd6088-441e-4a92-b852-8d27ba022aeb" />
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ  𝗁𝖾 𝗁𝗂𝗍 𝗆𝖾 𝖺𝗇𝖽 𝗂𝗍 𝖿𝖾𝗅𝗍
+ㅤㅤㅤㅤㅤㅤㅤㅤ𝓵𝗂𝗄𝖾 𝖺 𝗸𝗶𝘀𝘀ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ￣￣ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+<img width="500" height="259" alt="1000013249" src="https://github.com/user-attachments/assets/51ddbcf9-8335-4d03-9d07-93bcc438b7ab" />
+
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 ㅤㅤㅤㅤㅤㅤㅤ
